@@ -1,0 +1,1 @@
+body{background:#f3f3f3;font-family:Arial}.container{background:#fff;border-radius:10px;width:400px;margin:100px auto;padding:20px}.inputBox{gap:10px;display:flex}input{flex:1;padding:8px}button{cursor:pointer;padding:8px}ul{padding:0;list-style:none}li{justify-content:space-between;margin-top:10px;display:flex}.done{color:gray;text-decoration:line-through}
